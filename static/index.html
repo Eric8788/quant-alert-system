@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Quant Alert | Educational Demo</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://unpkg.com/lightweight-charts/dist/lightweight-charts.standalone.production.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <div class="header-left">
+                <h1>OE Quant Alert Panel <span class="badge">V2 Educational</span></h1>
+                <div class="status-indicator">
+                    <div class="dot"></div>
+                    <span>System Active</span>
+                </div>
+            </div>
+            <div class="header-controls">
+                <div class="control-group">
+                    <label for="asset-selector">Asset</label>
+                    <select id="asset-selector">
+                        <option value="BTC-USD">BTC/USDT</option>
+                    </select>
+                </div>
+                <div class="control-group">
+                    <label for="strategy-selector">Strategy</label>
+                    <select id="strategy-selector">
+                        <option value="vol_price">Vol + Price</option>
+                    </select>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-grid">
+            <!-- Left: Chart & Info -->
+            <div class="left-section">
+                <div class="chart-section">
+                    <div id="chart-container"></div>
+                    <div id="marker-tooltip" class="marker-tooltip hidden"></div>
+                </div>
+
+                <!-- Stage 2 Placeholder: Market Info -->
+                <div class="market-info-section">
+                    <div class="monitor-header-row">
+                        <h3>🗞️ Market Info <span class="placeholder-tag">Stage 2 Placeholder</span></h3>
+                        <div id="live-activity-tag" class="status-indicator-mini">
+                            <div class="dot green"></div>
+                            <span>Scanning Context...</span>
+                        </div>
+                    </div>
+                    <div class="market-info-placeholder">
+                        <div class="placeholder-content">
+                            <p><strong>System Status:</strong> Monitoring high-frequency signals for the selected asset.
+                            </p>
+                            <p class="sub-text">Contextual news and macro event correlations are being processed for the
+                                next educational module upgrade.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Semantic Market Monitor -->
+            <aside class="sidebar">
+                <div class="market-monitor">
+                    <div class="monitor-header">
+                        <h2>📊 Market Monitor</h2>
+                    </div>
+
+                    <!-- Current Market State (Always Visible) -->
+                    <div class="current-state-box">
+                        <div class="panel-tag">Live State</div>
+                        <div id="current-market-display">
+                            <p class="loading-text">Loading market state...</p>
+                        </div>
+                    </div>
+
+                    <!-- Alert Details (Conditional) -->
+                    <div id="alert-detail-section" class="alert-details">
+                        <div class="alert-detail-header">
+                            <div class="panel-tag alert">Alert Detail</div>
+                            <button id="back-to-current" class="hidden">Back to Current</button>
+                        </div>
+                        <div id="alert-detail-display">
+                            <p class="no-alert-text">No active alert triggered in current period.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom row: 2-column grid for info panels -->
+                <div class="info-grid">
+                    <!-- Left column: Rules -->
+                    <div class="rules-box">
+                        <h3>📐 Active Rules</h3>
+                        <div id="rules-display" class="rules-content">
+                            <p class="loading-text">Loading...</p>
+                        </div>
+                    </div>
+
+                    <!-- Right column: Asset + Status stacked -->
+                    <div class="info-stack">
+                        <div class="stats-box compact">
+                            <h3>🔭 Observed</h3>
+                            <div class="stat-row">
+                                <span>Symbol</span>
+                                <span class="value">BTC-USD</span>
+                            </div>
+                            <div class="stat-row">
+                                <span>Timeframe</span>
+                                <span class="value">1h</span>
+                            </div>
+                            <div class="stat-row">
+                                <span>Lookback</span>
+                                <span class="value" id="lookback-value">24h</span>
+                            </div>
+                        </div>
+
+                        <div class="status-box compact">
+                            <h3>⚙️ Status</h3>
+                            <div id="status-display" class="status-content">
+                                <p class="loading-text">Loading...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <script src="/static/script.js?v=2"></script>
+</body>
+
+</html>
