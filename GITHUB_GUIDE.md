@@ -13,7 +13,7 @@
    ```
    *这个脚本会帮您执行 `git init`, `git add .`, `git commit` 等枯燥的操作。*
 
-## 第二步：在 GitHub 上创建仓库
+## 第二步：在 GitHub 上创建仓库。
 1. 登录您的 GitHub 账号。
 2. 点击右上角的 **+** 号 -> **New repository** (新建仓库)。
 3. **Repository name**: 输入 `quant-alert-system` (或者您喜欢的名字)。
